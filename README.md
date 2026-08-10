@@ -95,20 +95,36 @@ Follow these steps to get the project running locally:
 
 ---
 
-## 🖼️ System Screenshots
+## 🖼️ System Screenshots Gallery
 
 <table align="center">
   <tr>
-    <td align="center"><img src="doc/home_page.png" width="400px;" alt="Landing Page"/><br /><sub><b>Landing Page</b></sub></td>
-    <td align="center"><img src="doc/admin_dashboard.png" width="400px;" alt="Admin Dashboard"/><br /><sub><b>Admin Dashboard</b></sub></td>
+    <td align="center"><img src="doc/home_page.png" width="450px;" alt="Landing Page"/><br /><sub><b>Landing Page</b></sub></td>
+    <td align="center"><img src="doc/about_page.png" width="450px;" alt="About Page"/><br /><sub><b>About Page</b></sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="doc/student_exam.png" width="400px;" alt="Student Examination"/><br /><sub><b>Student Examination</b></sub></td>
-    <td align="center"><img src="doc/student_dashboard.png" width="400px;" alt="Student Results"/><br /><sub><b>Student Results Dashboard</b></sub></td>
+    <td align="center"><img src="doc/tech_page.png" width="450px;" alt="Tech Stack"/><br /><sub><b>Technology Stack Overview</b></sub></td>
+    <td align="center"><img src="doc/admin_login.png" width="450px;" alt="Admin Login"/><br /><sub><b>Admin Login Portal</b></sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="doc/upload_test.png" width="400px;" alt="Upload Interface"/><br /><sub><b>Upload Questions (JSON API)</b></sub></td>
-    <td align="center"><img src="doc/top_students.png" width="400px;" alt="Rankings"/><br /><sub><b>Top Students Leaderboard</b></sub></td>
+    <td align="center"><img src="doc/admin_dashboard.png" width="450px;" alt="Admin Dashboard"/><br /><sub><b>Admin Dashboard & Stats</b></sub></td>
+    <td align="center"><img src="doc/add_student.png" width="450px;" alt="Add Student"/><br /><sub><b>Student Registration</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="doc/add_admin.png" width="450px;" alt="Add Admin"/><br /><sub><b>Admin Management</b></sub></td>
+    <td align="center"><img src="doc/upload_test.png" width="450px;" alt="Upload Questions"/><br /><sub><b>Exam Creator (JSON API)</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="doc/exams.png" width="450px;" alt="Exams"/><br /><sub><b>Uploaded Exams Management</b></sub></td>
+    <td align="center"><img src="doc/student_login.png" width="450px;" alt="Student Login"/><br /><sub><b>Student Login Portal</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="doc/student_dashboard.png" width="450px;" alt="Student Dashboard"/><br /><sub><b>Student Progress Dashboard</b></sub></td>
+    <td align="center"><img src="doc/student_exam.png" width="450px;" alt="Exam Library"/><br /><sub><b>Active Exam Library</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="doc/top_students.png" width="450px;" alt="Top Students"/><br /><sub><b>Global Rankings Leaderboard</b></sub></td>
+    <td align="center"><img src="doc/top_student.png" width="450px;" alt="Top Student View"/><br /><sub><b>Detailed Student Rankings</b></sub></td>
   </tr>
 </table>
 

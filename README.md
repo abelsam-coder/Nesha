@@ -95,3 +95,44 @@ Follow these steps to get the project running locally:
 ## 🏁 Conclusion
 
 The **E-Test System** serves as a complete web-based solution for academic demonstrations or learning full-stack Flask development. It covers the full cycle of modern web apps: authentication, database management, complex logic, and administrative control.
+
+---
+
+## 🔍 Technical Implementation Review
+
+### Backend Architecture
+The system is built using a functional approach with **Flask**, leveraging **Flask-SQLAlchemy** for ORM and **Flask-Migrate** for database versioning.
+
+#### 🔐 Authentication & Security
+- **Identity Generation:** Uses `uuid.uuid4()` to generate unique 6-digit numeric IDs for students and admins, ensuring collision-resistant identifiers.
+- **Session Management:** Implemented via Flask's native `session` object to track `admin` and `student` states independently.
+- **Access Control:** Decorator-like pattern used within routes to verify session existence before allowing access to dashboard and exam features.
+
+#### 📊 Data Modeling
+- **Relational Integrity:** Defines four core models: `Students`, `Admin`, `Question`, and `Test_Taken`.
+- **Dynamic Exam Logic:** The `Question` model uses a `test_id` (UUID) to group individual questions into a cohesive exam entity.
+- **Scoring Engine:** The `Test_Taken` model records individual question responses, allowing for granular post-exam review and relative score calculation.
+
+#### 🔌 API & Integration
+- **JSON Question Uploader:** A dedicated `/admin/upload_questions` POST endpoint allows bulk question ingestion from external JSON sources, returning structured status codes (201 for success, 400/500 for errors).
+
+#### 🛠️ Core Endpoints & Logic
+- **`@app.route('/get/<id>')`**: The heart of the examination engine. It dynamically renders questions for a specific `test_id` and processes multi-choice submissions.
+- **`@app.route('/review/<test_id>')`**: A sophisticated review logic that maps student answers against the correct answers stored in the `Test_Taken` and `Question` tables.
+- **Search System:** Uses SQLAlchemy's `ilike` for case-insensitive partial matches across exam titles and test IDs.
+
+### 📁 Codebase Structure
+```text
+project_root/
+├── app/
+│   └── app.py           # Core logic, routes, and models
+├── frontend/            # Jinja2 Templates (index, admin/, student/)
+└── migrations/          # Database version control files
+```
+
+---
+
+## 👤 Developer
+**Abel Samuel**
+- **Role:** Full-stack Developer
+- **Stack:** Flask, SQLAlchemy, MySQL/SQLite

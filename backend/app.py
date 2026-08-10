@@ -299,19 +299,29 @@ def sd():
 
     s = Test_Taken.query.filter_by(student=username).count()
     t = Question.query.group_by(Question.title).count()
-    highest = Test_Taken.query.order_by(desc(Test_Taken.score)).first()
-    total = Test_Taken.query.filter_by(student=student).all()
+
+    highest = (
+        Test_Taken.query.filter_by(student=username)
+        .order_by(desc(Test_Taken.score))
+        .first()
+    )
+
+    total = Test_Taken.query.filter_by(student=username).all()
     a = 0
-    v = Test_Taken.query.filter_by(student=student).count()
+
+    v = Test_Taken.query.filter_by(student=username).count()
     g = v if v else 1
-    avg = a / int(g)
+
     for i in total:
-        a += int(i)
+        a += int(i.score)
+
+    avg = a / int(g)
+
     return render_template(
         "student/dashboard.html",
         s=int(s),
-        highest=int(highest.score),
-        p=int(highest.question),
+        highest=int(highest.score) if highest else 0,
+        p=int(highest.question) if highest else 0,
         t=int(t),
         total=int(a),
         avg_score=float(avg),

@@ -92,6 +92,26 @@ Follow these steps to get the project running locally:
 
 ---
 
+
+---
+
+## 🖼️ System Screenshots
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="doc/home_page.png" width="400px;" alt="Landing Page"/><br /><sub><b>Landing Page</b></sub></td>
+    <td align="center"><img src="doc/admin_dashboard.png" width="400px;" alt="Admin Dashboard"/><br /><sub><b>Admin Dashboard</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="doc/student_exam.png" width="400px;" alt="Student Examination"/><br /><sub><b>Student Examination</b></sub></td>
+    <td align="center"><img src="doc/student_dashboard.png" width="400px;" alt="Student Results"/><br /><sub><b>Student Results Dashboard</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="doc/upload_test.png" width="400px;" alt="Upload Interface"/><br /><sub><b>Upload Questions (JSON API)</b></sub></td>
+    <td align="center"><img src="doc/top_students.png" width="400px;" alt="Rankings"/><br /><sub><b>Top Students Leaderboard</b></sub></td>
+  </tr>
+</table>
+
 ## 🏁 Conclusion
 
 The **E-Test System** serves as a complete web-based solution for academic demonstrations or learning full-stack Flask development. It covers the full cycle of modern web apps: authentication, database management, complex logic, and administrative control.
